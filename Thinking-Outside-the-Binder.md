@@ -1,6 +1,6 @@
 # Improving Technical Communication: "Thinking Outside the Binder"
 Enhancing the accessibility of technical information – making it less frustrating, less intimidating and more relevant, while maintaining the highest standards of accuracy, clarity and completeness.
-+ Technical Documentation - Hardcopy, Wiki and HTML5 help format
++ Technical Documentation - Hardcopy, Wiki and HTML5 Help format
 + Training Videos - Live action and animated software simulation
 + eLearning - Interactive content (SCORM) / Litmos LMS
 

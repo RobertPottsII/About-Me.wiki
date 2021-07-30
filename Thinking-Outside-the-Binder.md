@@ -33,12 +33,11 @@ Documenting products and procedures for SmartGrid applications in the electrical
 ![The Top of the Steps Gang](https://github.com/RobertPottsII/About-Me/blob/main/Top_Of_The_Steps_Gang.jpg)
 
 ***
-
-    <div align="left">
-          <a href="https://www.youtube.com/watch?v=hjGmKcOTego">
-             <img src="https://github.com/RobertPottsII/About-Me/blob/main/Video-play-3-16.png" style="width:100%;">
+<div>
+          <a href="https://youtu.be/192Ebs7z1qk">
+             <img src="https://github.com/RobertPottsII/About-Me/blob/main/Video-play-3-16.png">
           </a>
-    </div>
+</div>
 
 ***
 

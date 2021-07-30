@@ -36,7 +36,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
     <div align="left">
           <a href="https://www.youtube.com/watch?v=hjGmKcOTego">
-             <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+             <img src="https://github.com/RobertPottsII/About-Me/blob/main/Video-play-3-16.png" style="width:100%;">
           </a>
     </div>
 

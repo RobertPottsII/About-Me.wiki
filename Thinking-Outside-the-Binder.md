@@ -6,6 +6,7 @@ Enhancing the accessibility of technical information – making it less frustrat
 
 Documenting products and procedures for SmartGrid applications in the electrical transmission and distribution industry. Creation and editing of technical content, including manuals, design documents and software architecture descriptions. Development of design and layout templates and CSS-based stylesheets. Creation and editing of support graphics. Development of software testing scripts.
 
+***
 
 Sample Table:
 
@@ -16,4 +17,9 @@ Sample Table:
 | Row 3 Text 1 | Row 3 Text 2 | Row 3 Text 3 | Row 3 Text 4 |
 | Row 4 Text 1 | Row 4 Text 2 | Row 4 Text 3 | Row 4 Text 4 |
 | Row 5 Text 1 | Row 5 Text 2 | Row 5 Text 3 | Row 5 Text 4 |
+
+***
+
+Sample Image:
+
 

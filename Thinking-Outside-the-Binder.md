@@ -1,3 +1,9 @@
+# In This WIki:
+1. [Improving Technical Communication](#Improving-Technical-Communication)
+2. [Sample Table](##Sample-Table)
+3. [Sample Image](##Sample-Image)
+
+
 # Improving Technical Communication: "Thinking Outside the Binder"
 Enhancing the accessibility of technical information – making it less frustrating, less intimidating and more relevant, while maintaining the highest standards of accuracy, clarity and completeness.
 + **Technical Documentation** - Hard copy, Wiki and HTML5 Help format
@@ -10,7 +16,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
-Sample Table:
+## Sample Table:
 
 | Column 1 | Column 2 | Column 3 | Column 4 |
 ---|---|---|---
@@ -22,7 +28,7 @@ Sample Table:
 
 ***
 
-Sample Image:
+## Sample Image:
 
 ![The Top of the Steps Gang](https://github.com/RobertPottsII/About-Me/blob/main/Top_Of_The_Steps_Gang.jpg)
 

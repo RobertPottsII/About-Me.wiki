@@ -13,5 +13,6 @@ Sample Table:
 | Row 1 Text 1 | Row 1 Text 2 | Row 1 Text 3 | Row 1 Text 4 |
 | Row 2 Text 1 | Row 2 Text 2 | Row 2 Text 3 | Row 2 Text 4 |
 | Row 3 Text 1 | Row 3 Text 2 | Row 3 Text 3 | Row 3 Text 4 |
-
+| Row 4 Text 1 | Row 4 Text 2 | Row 4 Text 3 | Row 4 Text 4 |
+| Row 5 Text 1 | Row 5 Text 2 | Row 5 Text 3 | Row 5 Text 4 |
 

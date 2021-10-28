@@ -32,7 +32,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ## Periodic Table:
 
-![The Top of the Steps Gang](https://github.com/RobertPottsII/About-Me/blob/main/PeriodicTable.png)
+![Periodic Table](https://github.com/RobertPottsII/About-Me/blob/main/PeriodicTable.png)
 
 ***
 

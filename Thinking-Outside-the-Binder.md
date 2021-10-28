@@ -1,7 +1,7 @@
 ### In This Wiki:
 1. [Improving Technical Communication](#improving-technical-communication-thinking-outside-the-binder)
 2. [Sample Table](#Sample-Table)
-3. [Sample Image (.jpg)](#Sample-Image)
+3. [Sample Image (.jpg)](#Sample-Image-(.jpg))
 4. [Sample Image (.svg)](#Sample-Image)
 
 

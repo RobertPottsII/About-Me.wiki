@@ -44,7 +44,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ## Crystal Systems:
 
-![Crystal Systems](https://github.com/RobertPottsII/About-Me/blob/main/CrystalSystems.jpg)
+![Crystal Systems](https://github.com/RobertPottsII/About-Me/blob/main/CrystalSystems1.png)
 
 ***
 

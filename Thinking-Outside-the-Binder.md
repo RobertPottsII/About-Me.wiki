@@ -35,10 +35,6 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
-## [Link to the GitHub Markdown Language Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-***
-
 ## Ohms Law:
 
 ![Ohm's / Watt's Law](https://github.com/RobertPottsII/About-Me/blob/main/OhmsLawPieChart1.svg)

@@ -30,7 +30,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
-# [Link to the GitHub Markdown Language Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+### [Link to the GitHub Markdown Language Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ***
 

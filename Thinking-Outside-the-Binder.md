@@ -9,12 +9,11 @@ Documenting products and procedures for SmartGrid applications in the electrical
 [Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)
 
 ### In This Wiki:
-1. [Improving Technical Communication](#improving-technical-communication-thinking-outside-the-binder)
-2. [Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)
-3. [Sample Table](#Sample-Table)
-4. [Periodic Table](#Periodic-Table)
-5. [Ohms Law](#Ohms-Law)
-6. [Crystal Systems](#Crystal-Systems)
+[Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)
+[Sample Table](#Sample-Table)
+[Periodic Table](#Periodic-Table)
+[Ohms Law](#Ohms-Law)
+[Crystal Systems](#Crystal-Systems)
 
 
 ***

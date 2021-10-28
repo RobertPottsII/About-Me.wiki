@@ -10,10 +10,10 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ### In This Wiki:
 [Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)<br/>
-2. [Sample Table](#Sample-Table)
-3. [Periodic Table](#Periodic-Table)
-4. [Ohms Law](#Ohms-Law)
-5. [Crystal Systems](#Crystal-Systems)
+[Sample Table](#Sample-Table)<br/>
+[Periodic Table](#Periodic-Table)<br/>
+[Ohms Law](#Ohms-Law)<br/>
+[Crystal Systems](#Crystal-Systems)<br/>
 
 
 ***

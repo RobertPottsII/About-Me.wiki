@@ -44,7 +44,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ## Crystal Systems:
 
-![Ohm's / Watt's Law](https://github.com/RobertPottsII/About-Me/blob/main/CrystalSystems.svg)
+![Crystal Systems](https://github.com/RobertPottsII/About-Me/blob/main/CrystalSystems.svg)
 
 ***
 

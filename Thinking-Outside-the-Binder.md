@@ -28,13 +28,13 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
-## Sample Image:
+## Sample Image (.jpg):
 
 ![The Top of the Steps Gang](https://github.com/RobertPottsII/About-Me/blob/main/Top_Of_The_Steps_Gang.jpg)
 
 ***
 
-## Sample Image:
+## Sample Image (.svg):
 
 ![Ohm's / Watt's Law](https://github.com/RobertPottsII/About-Me/blob/main/OhmsLawPieChart.svg)
 

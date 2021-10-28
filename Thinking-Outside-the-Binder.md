@@ -6,8 +6,7 @@
 5. [Crystal Systems](#Crystal-Systems)
 
 
-# Improving Technical Communication: 
-# "Thinking Outside the Binder"
+# Improving Technical Communication: "Thinking Outside the Binder"
 Enhancing the accessibility of technical information – making it less frustrating, less intimidating and more relevant, while maintaining the highest standards of accuracy, clarity and completeness.
 + **Technical Documentation** - Hard copy, Wiki and HTML5 Help format
 + **Training Videos** - Live action and animated software simulation

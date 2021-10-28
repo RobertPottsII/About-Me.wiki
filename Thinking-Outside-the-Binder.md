@@ -1,12 +1,3 @@
-### In This Wiki:
-1. [Improving Technical Communication](#improving-technical-communication-thinking-outside-the-binder)
-2. [Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)
-3. [Sample Table](#Sample-Table)
-4. [Periodic Table](#Periodic-Table)
-5. [Ohms Law](#Ohms-Law)
-6. [Crystal Systems](#Crystal-Systems)
-
-
 # Improving Technical Communication: <br/>"Thinking Outside the Binder"
 Enhancing the accessibility of technical information – making it less frustrating, less intimidating and more relevant, while maintaining the highest standards of accuracy, clarity and completeness.
 + **Technical Documentation** - Hard copy, Wiki and HTML5 Help format

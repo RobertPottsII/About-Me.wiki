@@ -30,6 +30,10 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
+[I'm an inline-style link](https://www.google.com)
+
+***
+
 ## Periodic Table:
 
 ![Periodic Table](https://github.com/RobertPottsII/About-Me/blob/main/PeriodicTable.png)

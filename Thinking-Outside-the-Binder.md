@@ -9,7 +9,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 [Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)
 
 ### In This Wiki:
-1. [Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)
+[Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)<br/>
 2. [Sample Table](#Sample-Table)
 3. [Periodic Table](#Periodic-Table)
 4. [Ohms Law](#Ohms-Law)

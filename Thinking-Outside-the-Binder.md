@@ -3,6 +3,7 @@
 2. [Sample Table](#Sample-Table)
 3. [Periodic Table](#Periodic-Table)
 4. [Ohms Law](#Ohms-Law)
+5. [Crystal Systems](#Crystal-Systems)
 
 
 # Improving Technical Communication: "Thinking Outside the Binder"
@@ -38,6 +39,12 @@ Documenting products and procedures for SmartGrid applications in the electrical
 ## Ohms Law:
 
 ![Ohm's / Watt's Law](https://github.com/RobertPottsII/About-Me/blob/main/OhmsLawPieChart.svg)
+
+***
+
+## Crystal Systems:
+
+![Ohm's / Watt's Law](https://github.com/RobertPottsII/About-Me/blob/main/CrystalSystems.svg)
 
 ***
 

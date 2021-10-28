@@ -7,7 +7,7 @@ Enhancing the accessibility of technical information – making it less frustrat
 Documenting products and procedures for SmartGrid applications in the electrical transmission and distribution industry. Creation and editing of technical content, including manuals, design documents and software architecture descriptions. Development of design and layout templates and CSS-based style sheets. Creation and editing of support graphics. Development of software testing scripts.
 
 **Email:**&nbsp;&nbsp;[Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)<br/>
-**LinkedIn:**&nbsp;&nbsp;[Link to the GitHub Markdown Language Guide](https://linkedin.com/in/robert-bob-potts-98106a33)
+**LinkedIn:**&nbsp;&nbsp;[linkedin.com/in/robert-bob-potts-98106a33](https://linkedin.com/in/robert-bob-potts-98106a33)
 
 ### In This Wiki:
 [Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)<br/>

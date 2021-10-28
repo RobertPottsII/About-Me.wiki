@@ -1,9 +1,10 @@
 ### In This Wiki:
 1. [Improving Technical Communication](#improving-technical-communication-thinking-outside-the-binder)
-2. [Sample Table](#Sample-Table)
-3. [Periodic Table](#Periodic-Table)
-4. [Ohms Law](#Ohms-Law)
-5. [Crystal Systems](#Crystal-Systems)
+2. [Link to the GitHub Markdown Language Guide](#Link-to-the-GitHub-Markdown-Language-Guide)
+3. [Sample Table](#Sample-Table)
+4. [Periodic Table](#Periodic-Table)
+5. [Ohms Law](#Ohms-Law)
+6. [Crystal Systems](#Crystal-Systems)
 
 
 # Improving Technical Communication: <br/>"Thinking Outside the Binder"
@@ -15,6 +16,10 @@ Enhancing the accessibility of technical information – making it less frustrat
 Documenting products and procedures for SmartGrid applications in the electrical transmission and distribution industry. Creation and editing of technical content, including manuals, design documents and software architecture descriptions. Development of design and layout templates and CSS-based style sheets. Creation and editing of support graphics. Development of software testing scripts.
 
 [Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)
+
+***
+
+## [Link to the GitHub Markdown Language Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ***
 
@@ -30,13 +35,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
-### [Link to the GitHub Markdown Language Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-
-***
-
-## Periodic Table:
-
-![Periodic Table](https://github.com/RobertPottsII/About-Me/blob/main/PeriodicTable.png)
+## [Link to the GitHub Markdown Language Guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ***
 

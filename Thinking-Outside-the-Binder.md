@@ -1,8 +1,8 @@
 ### In This Wiki:
 1. [Improving Technical Communication](#improving-technical-communication-thinking-outside-the-binder)
 2. [Sample Table](#Sample-Table)
-3. [Sample Image (.jpg)](#Sample-Image)
-4. [Sample Image (.svg)](#Sample-Image)
+3. [Sample Image (.jpg)](#Sample-Image-1)
+4. [Sample Image (.svg)](#Sample-Image-2)
 
 
 # Improving Technical Communication: "Thinking Outside the Binder"
@@ -29,13 +29,13 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
-## Sample Image:
+## Sample Image 1:
 
 ![The Top of the Steps Gang](https://github.com/RobertPottsII/About-Me/blob/main/Top_Of_The_Steps_Gang.jpg)
 
 ***
 
-## Sample Image (.svg):
+## Sample Image 2:
 
 ![Ohm's / Watt's Law](https://github.com/RobertPottsII/About-Me/blob/main/OhmsLawPieChart.svg)
 

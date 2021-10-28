@@ -35,7 +35,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 ***
 
-## Ohms Law:
+## Periodic Table:
 
 ![Periodic Table](https://github.com/RobertPottsII/About-Me/blob/main/PeriodicTable.png "Periodic Table")
 

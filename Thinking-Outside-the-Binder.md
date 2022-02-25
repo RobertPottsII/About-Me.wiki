@@ -7,7 +7,7 @@
 Documenting products and procedures for SmartGrid applications in the electrical transmission and distribution industry. Creation and editing of technical content, including manuals, design documents and software architecture descriptions. Development of design and layout templates and CSS-based style sheets. Creation and editing of support graphics. Development of software testing scripts.
 
 **Contributions and Initiatives:**
-+ Developed multimedia and interactive training for internal and external customers.
++ Introduced multimedia and interactive training for internal and external customers.
 + Enabled the corporate wiki to be used as a library for product documentation, release notes, and Help Desk issues.
 + Teamed with software developers to incorporate Apache Subversion into the documentation process to enable collaboration on projects and provide version control. 
 

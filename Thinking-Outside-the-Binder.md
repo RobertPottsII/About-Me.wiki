@@ -9,7 +9,9 @@ Documenting products and procedures for SmartGrid applications in the electrical
 **Contributions and Initiatives:**
 + Introduced multimedia and interactive training for internal and external customers.
 + Enabled the corporate wiki to be used as a library for product documentation, release notes, and Help Desk issues.
-+ Teamed with software developers to incorporate Apache Subversion into the documentation process to enable collaboration on projects and provide version control. 
++ Teamed with software developers to incorporate Apache Subversion into the documentation process to enable collaboration on projects and provide version control.
+
+Click here [Click here](https://github.com/RobertPottsII/About-Me/blob/main/PeriodicTable.png)
 
 **Email:**&nbsp;&nbsp;[Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)<br/>
 **LinkedIn:**&nbsp;&nbsp;[linkedin.com/in/robert-bob-potts-98106a33](https://linkedin.com/in/robert-bob-potts-98106a33)

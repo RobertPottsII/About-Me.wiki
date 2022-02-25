@@ -8,7 +8,7 @@ Documenting products and procedures for SmartGrid applications in the electrical
 
 **Contributions and Innitiatives:**
 + Introducing training videos
-+ Modifying the corporate wiki to be used as libraries
++ Developed the corporate wiki (Mediawiki) for use as a library for documentation, release notes, and Help Desk issues.
 + Teamed with software developers to introduce Apache Subversion into the documentation process to enable collaboration on projects and provide version control. 
 
 **Email:**&nbsp;&nbsp;[Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)<br/>

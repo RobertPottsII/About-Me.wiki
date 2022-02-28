@@ -21,7 +21,7 @@ Extensive experience with the following applications:
 + **Graphics and Layout** - Adobe Creative Suite (Indesign, Photoshop, Illustrator)
 + **MS Office** - Word, PowerPoint, Publisher, Excel
 
-Comfortable working in the following environments:
+Comfortable working in multiple environments:
 
 + HTML, CSS, Linux
 

@@ -4,7 +4,7 @@
 + **Training Videos** - Live action and animated software simulation
 + **eLearning** - Interactive content (SCORM) / Litmos LMS
 
-Documenting products and procedures for SmartGrid applications in the electrical transmission and distribution industry. Creation and editing of technical content, including manuals, design documents and software architecture descriptions. Development of design and layout templates and CSS-based style sheets. Creation and editing of support graphics. Development of software testing scripts.
+Documenting products and procedures for Smart Grid applications in the electrical transmission and distribution industry. Creation and editing of technical content, including manuals, design documents and software architecture descriptions. Development of design and layout templates and CSS-based style sheets. Creation and editing of support graphics. Development of software testing scripts.
 
 **Contributions and Initiatives:**
 + Introduced multimedia and interactive training for internal and external customers.

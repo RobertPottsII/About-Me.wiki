@@ -17,7 +17,7 @@ Extensive experience with the following applications:
 
 + **Single Source/Content Management** - MadCap Suite (Flare, Analyzer, Capture)
 + **On-Line Learning** - Litmos (LMS Platform), Adobe Captivate (Content)
-+ **Audio-Video** - Activepresenter (Video Capture and Animation), Open Shot (Video Editing), Audacity (Audio Editing)
++ **Audio-Video** - ActivePresenter (Video Capture and Animation), Open Shot (Video Editing), Audacity (Audio Editing)
 + **Graphics and Layout** - Adobe Creative Suite (InDesign, Photoshop, Illustrator)
 + **MS Office** - Word, PowerPoint, Publisher, Excel
 

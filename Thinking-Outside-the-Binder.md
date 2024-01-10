@@ -28,6 +28,6 @@ Comfortable working in multiple environments:
 **Email:**&nbsp;&nbsp;[Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)<br/>
 **LinkedIn:**&nbsp;&nbsp;[linkedin.com/in/robert-bob-potts-98106a33](https://linkedin.com/in/robert-bob-potts-98106a33)
 
-This is an image ![Demo](CrystalSystems1.png).
+This is an image ![Demo](./CrystalSystems1.png).
 
 

@@ -29,5 +29,6 @@ Comfortable working in multiple environments:
 **LinkedIn:**&nbsp;&nbsp;[linkedin.com/in/robert-bob-potts-98106a33](https://linkedin.com/in/robert-bob-potts-98106a33)
 
 This is an image ![Demo](https://github.com/RobertPottsII/About-Me/CrystalSystems1.png).
+![](https://github.com/RobertPottsII/About-Me/CrystalSystems1.png)
 
 

@@ -27,6 +27,7 @@ Comfortable working in multiple environments:
 
 **Email:**&nbsp;&nbsp;[Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)<br/>
 **LinkedIn:**&nbsp;&nbsp;[linkedin.com/in/robert-bob-potts-98106a33](https://linkedin.com/in/robert-bob-potts-98106a33)
+
 ----------
 **Under Construction:**
 This is a PDF. This is a [PDF].(https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)

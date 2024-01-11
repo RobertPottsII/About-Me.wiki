@@ -35,11 +35,11 @@ Comfortable working in multiple environments:
 
 ![This is a PDF.] (Sample_1.pdf)
 
-![This is a PDF.]
+![This is a PDF.] <a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)" class="image fit"><img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png" alt=""></a>
 
 <a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)" class="image fit"><img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png" alt=""></a>
 
 [This is Google](https://www.google.com)
 
-![Thumbs Up Image](ThumbsUp.png)
+![Thumbs Up Image]<a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)" class="image fit"><img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png" alt=""></a>
 

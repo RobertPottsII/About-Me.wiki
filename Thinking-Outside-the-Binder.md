@@ -31,13 +31,17 @@ Comfortable working in multiple environments:
 ----------
 **Under Construction:**
 
-[My PDF](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
+[My PDF Absolute](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
+
+[My PDF Relative](/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 
 [My Graphic](https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png)
 
+
+
 (https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">)
 
-[This is a PDF.](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
+
 
 [This is a PDF.](/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 

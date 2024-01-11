@@ -31,9 +31,9 @@ Comfortable working in multiple environments:
 ----------
 **Under Construction:**
 
-[My PDF Absolute Path](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
+[My PDF Absolute Path](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf){:target="_blank"}
 
-[My PDF Relative Path](/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
+[My PDF Relative Path](/RobertPottsII/About-Me/blob/main/Sample_1.pdf){:target="_blank"}
 
 [My Graphic](https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png)
 

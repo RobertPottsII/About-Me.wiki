@@ -45,3 +45,4 @@ Comfortable working in multiple environments:
 
 <a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)"<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png"></a>
 
+<a href="(https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)"</a>

@@ -35,7 +35,7 @@ Comfortable working in multiple environments:
 
 [This is a PDF.](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 
-[This is a PDF.] (/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
+[This is a PDF.](/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 
 [This is a PDF.] (Sample_1.pdf)
 

@@ -43,7 +43,9 @@ Icon to Google:
 
 [<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">](http://www.google.com/)
 
+Icon to My PDF:
 
+[<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 
 
 

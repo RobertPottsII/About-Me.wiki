@@ -43,6 +43,6 @@ Comfortable working in multiple environments:
 
 [This is Google](https://www.google.com)
 
-<a href="[My.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)"</a>
+<"[My.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)"</a>
 
 <a href="(https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)"</a>

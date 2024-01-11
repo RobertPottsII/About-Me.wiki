@@ -39,23 +39,14 @@ Comfortable working in multiple environments:
 
 [My Link to Google](https://www.google.com)
 
+Icon to Google:
 
 [<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">](http://www.google.com/)
 
 
 
 
-(https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">)
 
-
-
-[This is a PDF.](/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
-
-[This is a PDF.] (Sample_1.pdf)
-
-![This is a PDF.] <a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)" class="image fit"><img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png" alt=""></a>
-
-<a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)" class="image fit"><img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png" alt=""></a>
 
 
 

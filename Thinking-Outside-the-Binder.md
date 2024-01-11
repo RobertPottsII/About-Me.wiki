@@ -37,6 +37,8 @@ Comfortable working in multiple environments:
 
 [My Graphic](https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png)
 
+[My Link to Google](https://www.google.com)
+
 
 
 (https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">)
@@ -51,5 +53,5 @@ Comfortable working in multiple environments:
 
 <a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)" class="image fit"><img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png" alt=""></a>
 
-[This is Google](https://www.google.com)
+
 

@@ -33,7 +33,7 @@ Comfortable working in multiple environments:
 
 [My PDF](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 
-[My PDF](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">)
+(https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">)
 
 [This is a PDF.](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 

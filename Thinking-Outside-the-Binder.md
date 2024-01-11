@@ -34,5 +34,7 @@ This is a PDF. (https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf
 
 This is a PDF. <a href="[Sample_1.pdf](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)" class="image fit"><img src="https://github.com/RobertPottsII/About-Me/blob/main/CrystalSystems1.png" alt=""></a>
 
+[This is Google](https://www.google.com)
 
+![Thumbs Up Image](ThumbsUp.png)
 

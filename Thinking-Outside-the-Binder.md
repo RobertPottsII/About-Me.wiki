@@ -41,11 +41,11 @@ Comfortable working in multiple environments:
 
 Icon to Google:
 
-[<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">](http://www.google.com/)
+[<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp_Small.jpg">](http://www.google.com/)
 
 Icon to My PDF:
 
-[<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp.png">](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
+[<img src="https://github.com/RobertPottsII/About-Me/blob/main/ThumbsUp_Small.jpg">](https://github.com/RobertPottsII/About-Me/blob/main/Sample_1.pdf)
 
 
 

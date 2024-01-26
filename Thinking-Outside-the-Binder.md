@@ -33,6 +33,3 @@ Comfortable working in multiple environments:
 
 
 
-
-
-

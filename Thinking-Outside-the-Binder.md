@@ -29,9 +29,7 @@ Comfortable working in multiple environments:
 **LinkedIn:**&nbsp;&nbsp;[linkedin.com/in/robert-bob-potts-98106a33](https://linkedin.com/in/robert-bob-potts-98106a33)
 
 ----------
-**Under Construction:**
 
-[Go to Page 2](https://github.com/RobertPottsII/About-Me/blob/main/Page2.md)
 
 
 

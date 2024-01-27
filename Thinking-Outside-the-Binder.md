@@ -27,15 +27,15 @@ Comfortable working in multiple environments:
 
 **Experience:**
   
-+ **Senior Technical Writer / Trainer,** Minsait ACS, Norcross, Georgia – June 2012 - Present  
-+ Smart Grid Distribution Management System software provider.  
-+ **Project Manager / Editor**, Omni Tech Trans, Atlanta, Georgia –  February 1996 - May 2012  
-+ English and foreign language writing, translation and typesetting services.  
++ **Senior Technical Writer / Trainer,** Minsait ACS, Norcross, Georgia – June 2012 - Present
+Smart Grid Distribution Management System software provider.  
++ **Project Manager / Editor**, Omni Tech Trans, Atlanta, Georgia –  February 1996 - May 2012
+English and foreign language writing, translation and typesetting services.  
 
-UNITED STATES ARMY,  1984 – 1988.  Graduate:  Primary Leadership Development Course (PLDC) and Basic Non‑ Commissioned Officers Course (BNCOC).  Recommended for Advanced Non-Commissioned Officers Course.  Expert Infantry.  Airborne Qualified.
-Leadership:  Non-Commissioned Officer and Squad Leader.  
-Responsibility:  Track Commander and Fire Direction and Control NCO.  Garrison Safety NCO.
-Expertise:  Training of other Squad Leaders in advanced Fire Direction and Control procedures.
+**UNITED STATES ARMY,  1984 – 1988.**  Graduate:  Primary Leadership Development Course (PLDC) and Basic Non‑ Commissioned Officers Course (BNCOC).  Recommended for Advanced Non-Commissioned Officers Course.  Expert Infantry.  Airborne Qualified.
+**Leadership:**  Non-Commissioned Officer and Squad Leader.  
+**Responsibility:**  Track Commander and Fire Direction and Control NCO.  Garrison Safety NCO.
+**Expertise:**  Training of other Squad Leaders in advanced Fire Direction and Control procedures.
 
 **Email:**&nbsp;&nbsp;[Potts.Robert.C@gmail.com](mailto:Potts.Robert.C@gmail.com)<br/>
 **LinkedIn:**&nbsp;&nbsp;[linkedin.com/in/robert-bob-potts-98106a33](https://linkedin.com/in/robert-bob-potts-98106a33)

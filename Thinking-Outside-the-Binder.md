@@ -32,7 +32,7 @@ Smart Grid Distribution Management System software provider.
 + **Project Manager / Editor**, Omni Tech Trans, Atlanta, Georgia –  February 1996 - May 2012
 English and foreign language writing, translation and typesetting services.  
 
-**United States Army**
+**United States Army:**
 
 Graduate: Primary Leadership Development Course (PLDC) and Basic Non‑ Commissioned Officers Course (BNCOC). Recommended for Advanced Non-Commissioned Officers Course.  Expert Infantry.  Airborne Qualified.
 + **Leadership:**  Non-Commissioned Officer and Squad Leader.  

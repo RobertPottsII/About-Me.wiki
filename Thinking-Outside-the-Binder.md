@@ -25,11 +25,12 @@ Comfortable working in multiple environments:
 
 + HTML, CSS, Linux
 
-Experience:  
-Senior Technical Writer / Trainer, Minsait ACS, Norcross, Georgia – June 2012 - Present
-Smart Grid Distribution Management System software provider.
-Project Manager / Editor, Omni Tech Trans, Atlanta, Georgia –  February 1996 - May 2012
-English and foreign language writing, translation and typesetting services.
+**Experience:**
+  
++ **Senior Technical Writer / Trainer,** Minsait ACS, Norcross, Georgia – June 2012 - Present  
++ Smart Grid Distribution Management System software provider.  
++ **Project Manager / Editor**, Omni Tech Trans, Atlanta, Georgia –  February 1996 - May 2012  
++ English and foreign language writing, translation and typesetting services.  
 
 UNITED STATES ARMY,  1984 – 1988.  Graduate:  Primary Leadership Development Course (PLDC) and Basic Non‑ Commissioned Officers Course (BNCOC).  Recommended for Advanced Non-Commissioned Officers Course.  Expert Infantry.  Airborne Qualified.
 Leadership:  Non-Commissioned Officer and Squad Leader.  

@@ -16,7 +16,7 @@ Documenting products and procedures for Smart Grid applications in the electrica
 Extensive experience with the following applications:
 
 + **Single Source/Content Management** - MadCap Suite (Flare, Analyzer, Capture)
-+ **On-Line Learning** - Litmos (LMS Platform), Adobe Captivate (Content)
++ **eLearning** - Litmos (LMS Platform), Adobe Captivate (Content)
 + **Audio-Video** - ActivePresenter (Video Capture and Animation), Open Shot (Video Editing), Audacity (Audio Editing)
 + **Graphics and Layout** - Adobe Creative Suite (InDesign, Photoshop, Illustrator)
 + **MS Office** - Word, PowerPoint, Publisher, Excel

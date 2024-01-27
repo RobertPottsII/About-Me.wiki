@@ -34,7 +34,7 @@ English and foreign language writing, translation and typesetting services.
 
 **United States Army:**
 
-Graduate: Primary Leadership Development Course (PLDC) and Basic Non‑ Commissioned Officers Course (BNCOC). Recommended for Advanced Non-Commissioned Officers Course.  Expert Infantry.  Airborne Qualified.
+Graduate: Primary Leadership Development Course (PLDC) and Basic Non‑Commissioned Officers Course (BNCOC). Recommended for Advanced Non-Commissioned Officers Course.  Expert Infantry.  Airborne Qualified.
 + **Leadership:**  Non-Commissioned Officer and Squad Leader.  
 + **Responsibility:**  Track Commander and Fire Direction and Control NCO.  Garrison Safety NCO.
 + **Expertise:**  Training of other Squad Leaders in advanced Fire Direction and Control procedures.

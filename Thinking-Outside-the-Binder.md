@@ -25,7 +25,7 @@ Comfortable working in multiple environments:
 
 + HTML, CSS, Linux
 
-Experience:
+Experience:  
 Senior Technical Writer / Trainer, Minsait ACS, Norcross, Georgia – June 2012 - Present
 Smart Grid Distribution Management System software provider.
 Project Manager / Editor, Omni Tech Trans, Atlanta, Georgia –  February 1996 - May 2012

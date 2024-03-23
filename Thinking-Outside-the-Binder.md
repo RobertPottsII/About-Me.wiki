@@ -15,7 +15,7 @@ Documenting products and procedures for Smart Grid applications in the electrica
 
 Extensive experience with the following applications:
 
-+ **Single Source/Content Management** - XML DITA (Oxygen XML Author) and DITA-like (MadCap Flare, Lingo, and Analyzer)
++ **Single Source/Content Management** - XML DITA (Oxygen XML Author) and DITA-like (MadCap Flare, Analyzer, and Lingo)
 + **eLearning** - Litmos (LMS Platform), Adobe Captivate (Content)
 + **Audio-Video** - ActivePresenter (Video Capture and Animation), Open Shot (Video Editing), Audacity (Audio Editing)
 + **Graphics and Layout** - Adobe Creative Suite (InDesign, Photoshop, Illustrator)
